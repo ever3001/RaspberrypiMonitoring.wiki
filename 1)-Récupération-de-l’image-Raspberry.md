@@ -1,4 +1,5 @@
 Pour télécharger l’image Raspberry : https://www.raspberrypi.org/downloads/raspbian/
+
 Pour installer l’image sur le Raspberry, il y a 2 solutions:
 Solution 1 :
 Télécharger Win32DiskImager http://sourceforge.net/projects/win32diskimager/ puis
