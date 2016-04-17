@@ -10,7 +10,7 @@ ouvrir windiskimager et charger l’image de votre OS (xxx.img) puis copier sur 
 forcément les bons !
 
 Solution 2 :
-Page 4 sur 10T élécharger l’outil de formatage de la carte sd (https://www.sdcard.org/downloads/
+Télécharger l’outil de formatage de la carte sd (https://www.sdcard.org/downloads/
 formatter_4/eula_windows/) . Insérer la carte sd dans un lecteur, puis la formater. Ensuite
 télécharger http://downloads.raspberrypi.org/noobs , le décompresser et copier les fichiers
 décompressés à la racine de la carte. La carte SD est alors prête à être insérée dans la
