@@ -55,7 +55,7 @@ wpa_key_mgmt=WPA-PSK WPA-EAP WPA-PSK-SHA256 WPA-EAP-SHA256
 Next you need to edit the network interfaces configuration to force the WLAN card to only run in
 the access point mode. Assuming that the access point network will use the address space
 192.168.8.* the file /etc/network/interfaces should look something like this:
-# interfaces(5) file used by ifup(8) and ifdown(8)
+interfaces(5) file used by ifup(8) and ifdown(8)
 auto lo
 iface lo inet loopback
 auto wlan0
@@ -123,7 +123,7 @@ Power Management:off
 ifconfig
 ```
 
-wlan0 Link encap:Ethernet HWaddr f4:ec:38:de:c8:d2
+wlan0 Link encap:Ethernet HWaddr f4:ec:38:dj:c8:d2
 inet addr:192.168.8.1 Bcast:192.168.8.255 Mask:255.255.255.0
 inet6 addr: fe80::f6ec:38ff:fede:c8d2/64 Scope:Link
 UP BROADCAST RUNNING MULTICAST MTU:1500 Metric:1
